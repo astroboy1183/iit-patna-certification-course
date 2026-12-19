@@ -14,7 +14,7 @@ The slides use LangChain 0.x classes (`LLMChain`, `SequentialChain`, `Conversati
 
 | Folder | Files |
 |---|---|
-| [01_chains_in_langchain](01_chains_in_langchain) | No chain vs a simple chain · linear sequential chain · parallel (non-linear) chain · router chain · custom hybrid chain · pre- and post-processing chain |
+| [01_chains_in_langchain](01_chains_in_langchain) | No chain vs a simple chain · linear sequential chain · parallel (non-linear) chain · router chain · custom hybrid chain · pre- and post-processing chain · `07_chains_summary_demo.py`, the course's demo of every chain type in one script |
 | [02_memory_in_langchain](02_memory_in_langchain) | No memory · basic message history · summary memory · buffer window memory · token buffer memory |
 
 Each folder has its own `.venv` and `requirements.txt`, and reads its model settings from `config.json` and its API keys from `.env`.
