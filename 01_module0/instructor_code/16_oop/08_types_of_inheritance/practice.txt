@@ -1,0 +1,2 @@
+1. Create a Person class with name, Student and Teacher classes that inherit it (hierarchical).
+2. Create a Device → Phone → Smartphone chain using multilevel inheritance.
